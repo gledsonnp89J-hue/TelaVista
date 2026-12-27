@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Filme ficticio de teste" group-title="Teste" imdb-id="tt1234567" imdb-rating="8.7" imdb-score="8.7" rating="8.7",Filme ficticio de teste
+https://example.org/video-teste.mp4
