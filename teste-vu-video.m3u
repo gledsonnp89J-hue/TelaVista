@@ -1,0 +1,3 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="Video de teste" group-title="FILMES: TESTE" imdb-rating="8.7" imdb-score="8.7" rating="8.7",Video de teste
+https://samplefiles-cdn.com/video/mp4/sample-720p-10s-no-audio.mp4
